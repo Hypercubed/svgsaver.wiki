@@ -19,3 +19,4 @@
 | Opera 15+          | FileSaver          | FileSaver          |
 | Opera < 15         | FileSaver, Blob.js | FileSaver, Blob.js |
 | Safari > 6         | yes                | no                 |
+| Edge               | yes                | yes                |
