@@ -6,6 +6,7 @@
 | Firefox 40 | FileSaver | FileSaver |
 | IE 11      | FileSaver | no*       |
 | Safari v5  | yes       | no*       |
+| Safari > 6 | yes       | no*       |
 
 * Security issue reported converting canvas to Blob.
 
@@ -18,5 +19,4 @@
 | IE 10              | FileSaver          | no                 |
 | Opera 15+          | FileSaver          | FileSaver          |
 | Opera < 15         | FileSaver, Blob.js | FileSaver, Blob.js |
-| Safari > 6         | yes                | no                 |
 | Edge               | yes                | yes                |
