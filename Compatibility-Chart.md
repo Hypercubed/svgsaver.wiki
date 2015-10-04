@@ -13,7 +13,7 @@ For maximum compatibility across browsers include [eligrey/FileSaver.js/](https:
 | Safari < 6         | 5.1              | yes         | no*                         |
 | Safari > 6         | 6.1              | yes         | no*                         |
 
-* Security issue reported converting canvas to Blob.
+\* Security issue reported converting canvas to Blob.
 
 # Unconfirmed
 
