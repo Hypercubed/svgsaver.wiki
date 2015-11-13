@@ -7,7 +7,7 @@ For maximum compatibility across browsers include [eligrey/FileSaver.js/](https:
 | Chrome             | 45               | yes         | yes                         |
 | Chrome for Android | 45               | yes         | yes                         |
 | Opera 15+          | 32               | yes         | yes                         |
-| Firefox 20+        | 40               | FileSaver   | FileSaver                   |
+| Firefox 20+        | 40               | yes         | yes                         |
 | IE 10+             | 11               | FileSaver   | no*                         |
 | Edge               | 20               | FileSaver   | FileSaver, canvas-toBlob.js |
 | Safari < 6         | 5.1              | yes         | no*                         |
